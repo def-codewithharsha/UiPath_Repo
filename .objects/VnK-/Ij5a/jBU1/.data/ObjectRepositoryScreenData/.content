@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryScreenData ContentHash="KEabumWVhUmVjpkgDc6pGg" Reference="ZiP5pRKVWk622mrtXCdVaQ/jBU1ip-zzU2Qx7VSlIlmVg" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:scg="clr-namespace:System.Collections.Generic;assembly=System.Private.CoreLib" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryScreenData.Data>
+    <TargetApp x:Key="TargetApp" Area="-9, -9, 1938, 1038" BrowserType="Chrome" ContentHash="_JbID7fvj0ivBlVbJFk9VA" IconBase64="iVBORw0KGgoAAAANSUhEUgAAABAAAAAQCAYAAAAf8/9hAAAAAXNSR0IArs4c6QAAAARnQU1BAACxjwv8YQUAAAAJcEhZcwAAEnQAABJ0Ad5mH3gAAABbSURBVDhPY3h1VOw/DHOoHyEZM8A0Us0AUl2E1QBkmhAmaAAhFxFlADKNjkk2AN1FZBmATFNkAAiTbQAMk2QADJNlAC6M1wBsNqJjnAYQi1EMIMZGdAw3gFwMAAOUOX1CmNE5AAAAAElFTkSuQmCC" Reference="ZiP5pRKVWk622mrtXCdVaQ/jBU1ip-zzU2Qx7VSlIlmVg" Selector="&lt;html app='chrome.exe' title='SHA1 online' /&gt;" Url="[In_Hash_URL]" Version="V2">
+      <imageRef attrName="InformativeScreenshot" originalValue="ef6b9a9dbe185e616afaa6372e8672e5.jpg" xmlns="">0xgv9ogkmrkuaOXPfPeTdGQ</imageRef>
+    </TargetApp>
+    <scg:List x:TypeArguments="ObjectRepositoryVariableData" x:Key="Variables" Capacity="1">
+      <ObjectRepositoryVariableData IsVariable="False" Name="In_Hash_URL" />
+    </scg:List>
+  </ObjectRepositoryScreenData.Data>
+</ObjectRepositoryScreenData>

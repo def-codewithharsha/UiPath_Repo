@@ -1,0 +1,6 @@
+{
+  "Name": "Hash_Map_Updater",
+  "ProjectType": "Process",
+  "Description": "Login to Acme System 1. Check and update hash map",
+  "MainFile": "Main.xaml"
+}

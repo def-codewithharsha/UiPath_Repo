@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="HBWw4k5lcUqD_-7-kCzPfw" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:scg="clr-namespace:System.Collections.Generic;assembly=System.Private.CoreLib" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" BrowserURL="acme-test.uipath.com/work-items/107754749" CVScreenId="cdaecb66-2731-4615-8b19-dca6f9f65ea0" CvType="AnyWordGroup" DesignTimeRectangle="491, 602, 128, 16" ElementType="Text" ElementVisibilityArgument="Interactive" Guid="0cf26646-47a2-41fe-b260-b11df99dae26" ScopeSelectorArgument="&lt;html app='chrome.exe' title='ACME System 1 - Work Items' /&gt;" SearchSteps="CV" TargetType="ComputerVisionBased" Version="V6" WaitForReadyArgument="Interactive">
+      <TargetAnchorable.Anchors>
+        <scg:List x:TypeArguments="ITarget" Capacity="4">
+          <Target CVScreenId="cdaecb66-2731-4615-8b19-dca6f9f65ea0" CvTextArea="381, 602, 107, 16" CvTextArgument="Client Name:" CvType="Text" DesignTimeRectangle="383, 602, 106, 20" FuzzySelectorArgument="&lt;webctrl type='' tag='B' class='' aaname='Client Name:' matching:class='fuzzy' fuzzylevel:class='0.0' matching:aaname='fuzzy' fuzzylevel:aaname='0.0' check:innerText='Client Name:' /&gt;" Guid="90cc37ba-72d7-4432-95ae-b893267daf02" SearchSteps="FuzzySelector, CV" />
+        </scg:List>
+      </TargetAnchorable.Anchors>
+      <imageRef attrName="InformativeScreenshot" originalValue="88ac1bbb4e2e78277c9832c231c6d6c3.png" xmlns="">0E0mPQMNYsEaraGs5atpnFQ</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">GetText</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

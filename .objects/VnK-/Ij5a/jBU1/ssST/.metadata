@@ -1,0 +1,14 @@
+﻿{
+  "Name": "SHA1 and other hash fun…",
+  "Type": "Element",
+  "TaxonomyType": "Label",
+  "Id": "ssSTN5s5g0K1E4P_UV1zZA",
+  "Reference": "ZiP5pRKVWk622mrtXCdVaQ/ssSTN5s5g0K1E4P_UV1zZA",
+  "ParentRef": "ZiP5pRKVWk622mrtXCdVaQ/jBU1ip-zzU2Qx7VSlIlmVg",
+  "Created": "2025-10-14T11:36:53.2782861Z",
+  "Updated": "2025-10-14T11:36:53.2782861Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=25.10.16.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=25.10.1.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

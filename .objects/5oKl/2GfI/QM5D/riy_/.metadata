@@ -1,0 +1,14 @@
+﻿{
+  "Name": "Password",
+  "Type": "Element",
+  "TaxonomyType": "Password",
+  "Id": "riy_C4kiP0Gs9-tufYeqKA",
+  "Reference": "ZiP5pRKVWk622mrtXCdVaQ/riy_C4kiP0Gs9-tufYeqKA",
+  "ParentRef": "ZiP5pRKVWk622mrtXCdVaQ/QM5DxF8xfEuK2Nmsj4YZBA",
+  "Created": "2025-10-14T10:30:51.7304232Z",
+  "Updated": "2025-10-14T10:30:51.7304232Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=25.10.16.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=25.10.1.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}
